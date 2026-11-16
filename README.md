@@ -1,2 +1,2 @@
-# API-Dashboard-
-Sistema para adquirir informações de uma API
+# API-Dashboard - Precificação de carros
+Sistema para adquirir informações da tabela FIPE via API Brasil
