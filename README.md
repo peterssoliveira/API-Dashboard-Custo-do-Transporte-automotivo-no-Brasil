@@ -1,6 +1,7 @@
 # API-Dashboard - preco da mobilidade no Brasil
 
 Nosso trabalho cruza os dados de preço de veículos pela renda per capta de cada estado e a população total desses carros em cada estado, também traz informações dos preços da gasolina e gasto por veículo, comparando os estados e regiões
+Para rodar: Baixe todos os códigos e tudo na mesma pasta rode Main.py, caso seja nescessário rode no cmd python -m pip install -r requirements.txt (dentro da pasta onde estão os códigos)
 
 Códigos:
 Main.py: é o app de fato que chama os outros códigos para rodar tudo.
