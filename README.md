@@ -1,4 +1,4 @@
-<img width="1148" height="760" alt="image" src="https://github.com/user-attachments/assets/f15b9646-4420-4017-b954-79163d2d56a8" /># API-Dashboard - preco da mobilidade no Brasil
+# API-Dashboard - preco da mobilidade no Brasil
 
 Nosso trabalho cruza os dados de preço de veículos pela renda per capta de cada estado e a população total desses carros em cada estado, também traz informações dos preços da gasolina e gasto por veículo, comparando os estados e regiões
 Link do Youtube: https://youtu.be/dmZthtyBDms
