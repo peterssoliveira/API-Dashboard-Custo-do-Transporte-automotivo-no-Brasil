@@ -6,7 +6,8 @@ Integrantes do grupo: Peter Silva de Souza Oliveira, Rafael Nogueira Gomide, Mar
 
 Para rodar: Baixe todos os códigos e tudo na mesma pasta rode Main.py, caso seja nescessário rode no cmd python -m pip install -r requirements.txt (dentro da pasta onde estão os códigos)
 
-![Gráfico secundario](assets/Comparações.jpg)
+![Gráfico secundario](files/Comparações.jpg)
+
 Códigos:
 Main.py: é o app de fato que chama os outros códigos para rodar tudo.
 Coleta.py: Busca os dados Pega estados, malha do mapa e população no IBGE, os preços de cada veículo na FIPE, a frota por estado e modelo na Senatran e o preço da gasolina e do diesel na ANP. Também guarda o catálogo dos 30 veículos, as faixas de preço e o consumo (km/l) de cada modelo.
