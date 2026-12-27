@@ -6,7 +6,7 @@ Integrantes do grupo: Peter Silva de Souza Oliveira, Rafael Nogueira Gomide, Mar
 
 Para rodar: Baixe todos os códigos e tudo na mesma pasta rode Main.py, caso seja nescessário rode no cmd python -m pip install -r requirements.txt (dentro da pasta onde estão os códigos)
 
-![Gráfico secundario](files/Comparações.jpg)
+![Gráfico secundario](Comparações.jpg)
 
 Códigos:
 Main.py: é o app de fato que chama os outros códigos para rodar tudo.
