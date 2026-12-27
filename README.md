@@ -7,7 +7,7 @@ Integrantes do grupo: Peter Silva de Souza Oliveira, Rafael Nogueira Gomide, Mar
 Para rodar: Baixe todos os códigos e tudo na mesma pasta rode Main.py, caso seja nescessário rode no cmd python -m pip install -r requirements.txt (dentro da pasta onde estão os códigos)
 
 ![Gráfico secundario](Mapa_e_análise_do_estado.jpg)
-![Gráfico prime](Gasto_Combustíveis.jpg.jpg)
+![Gráfico secundario](Gasto_Combustíveis.jpg.jpg)
 
 
 Códigos:
